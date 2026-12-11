@@ -271,7 +271,7 @@ function heroiJaExiste($conexao, $nome_digitado) {
     // 1. Limpar os dados para evitar SQL Injection na procura
     $nome_limpo = mysqli_real_escape_string($conexao, $nome_digitado);
     
-    // 2. Faz um SELECT procurando especificamente aquele nome
+    // 2. Faz um SELECT procuranente aquele nome
     $sql = "SELECT id FROM herois WHERE nome = '$nome_limpo'";
     $resultado = mysqli_query($conexao, $sql);
     

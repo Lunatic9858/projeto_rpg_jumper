@@ -4,8 +4,8 @@
 // ==========================================
 
 $servidor = "localhost"; // Onde o cofre está (nosso próprio PC)
-$usuario  = "root";      // Usuário mestre padrão do XAMPP
-$senha    = "";          // O XAMPP vem sem senha por padrão
+$usuario  = "SEU_USUARIO";      // Usuário mestre padrão do XAMPP
+$senha    = "SUA_SENHA";          // O XAMPP vem sem senha por padrão
 $banco    = "jumper_rpg"; // O nome exato do banco que criamos
 
 // A Ponte: Tenta estabelecer a conexão
