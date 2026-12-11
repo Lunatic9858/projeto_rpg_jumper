@@ -4,7 +4,7 @@
 // Cadastro de novo usuário (bônus da Aula 30)
 // ==========================================
 
-// TODO 1: Importe config.php, functions.php e conexao.php
+
 
 require_once 'config.php'; 
 require_once 'functions.php'; 
